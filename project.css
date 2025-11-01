@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+h1{
+    padding:20px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: black;
+    color:white;
+}
+body{
+    background-image: url('clock.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+    background-color: #f4f4f9;
+    color:b#333;
+    line-height: 1.6;
+    padding:20px;
+}
+header {
+   font-weight: bold;
+  
+  text-align: center;
+  background-color: #4CAF50;
+  color: black;
+  padding: 20px 0;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  
+}
+
+/* Form */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+    
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Data display section */
+#data-display {
+    text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Summary section */
+#summary {
+    text-align: center;
+  max-width: 600px;
+  margin: 20px auto;
+  background: #e8f5e9;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.mid{
+  text-align: center;
+  margin-top: 15px;
+}
+#resetbtn{
+  color:white;
+  background-color: red;
+  padding: 10px 15px;
+  margin-bottom : 10px;
+  font-weight: bold;
+}
